@@ -141,13 +141,13 @@ export const portfolioData = {
       description:
         "Customer-facing AI scheduling agent utilizing Retrieval-Augmented Generation (RAG), LangChain, and a Pinecone vector database to semantically query course prerequisites and generate conflict-free, personalized timetables.",
       impact: "Sub-second API responsiveness (~250ms–900ms avg under 100+ concurrent users) with zero-intervention CI/CD deployment",
-      tags: ["RAG", "LangChain", "Pinecone", "TypeScript", "React", "Node.js (Express)", "PostgreSQL (Supabase)", "Docker", "GitHub Actions", "Google Cloud VM", "Jest", "JMeter"],
+      tags: ["RAG", "LangChain", "Pinecone", "TypeScript", "React", "Node.js", "Express.js", "PostgreSQL (Supabase)", "Docker", "GitHub Actions", "Google Cloud VM", "Jest", "JMeter"],
       githubUrl: "https://github.com/kevin-lann/course-matrix",
       highlights: [
         "AI & RAG Architecture: Spearheaded end-to-end development of a customer-facing AI scheduling agent using RAG, LangChain, and Pinecone vector embeddings to semantically query prerequisites and synthesize conflict-free timetables.",
         "CI/CD & Cloud Infrastructure: Architected an automated CI/CD pipeline with GitHub Actions and Docker to run test suites, build commit-SHA and master container images, and deploy zero-intervention updates via SSH to a Google Cloud VM (e2-medium).",
         "Testing & Performance Engineering: Directed unit, integration, and load testing protocols using Jest and Apache JMeter, validating sub-second API responsiveness (~250ms–900ms) under 100+ concurrent user loads.",
-        "Full-Stack & Agile Delivery: Collaborated in a 5-person Agile/Scrum team using TypeScript, React, Node.js (Express), and PostgreSQL (Supabase), enforcing strict GitHub PR code reviews and branch protection across bi-weekly sprints."
+        "Full-Stack & Agile Delivery: Collaborated in a 5-person Agile/Scrum team using TypeScript, React, Node.js (Express.js), and PostgreSQL (Supabase), enforcing strict GitHub PR code reviews and branch protection across bi-weekly sprints."
       ],
     },
     {
@@ -262,6 +262,7 @@ export const portfolioData = {
       skills: [
         "React.js",
         "Node.js",
+        "Express.js",
         "Next.js",
         "TanStack",
         "Flask",
