@@ -65,10 +65,10 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
       })
     ).toBeVisible();
 
-    // Verify Project 04 - PT. Lajukarsa Global Industri & Thrill Bicycles Platforms + both live links
+    // Verify Project 04 - PT. Lajurkasa Global Industri & Thrill Bicycles Platforms + both live links
     await expect(
       workSection.getByRole("heading", {
-        name: "PT. Lajukarsa Global Industri & Thrill Bicycles Platforms",
+        name: "PT. Lajurkasa Global Industri & Thrill Bicycles Platforms",
       })
     ).toBeVisible();
 
@@ -121,7 +121,7 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     ).toBeVisible();
     await expect(
       expSection.getByRole("heading", {
-        name: "PT. Lajukarsa Global Industri",
+        name: "PT. Lajurkasa Global Industri",
       })
     ).toBeVisible();
     await expect(
@@ -130,7 +130,7 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
       })
     ).toBeVisible();
 
-    // Check dual links on PT. Lajukarsa Global Industri experience card
+    // Check dual links on PT. Lajurkasa Global Industri experience card
     await expect(
       expSection.getByRole("link", { name: /PT\. LGI Site/i })
     ).toHaveAttribute("href", "https://pt-lgi-website.vercel.app/");

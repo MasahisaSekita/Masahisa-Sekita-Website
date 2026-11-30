@@ -28,7 +28,7 @@ All content is synchronized with Masahisa Sekita's official resume and managed i
   - Cloud Infrastructure & Load Testing Suite — GCP, Docker, JUnit, JMeter
 - **02 — Experience & Contributions:**
   - YOBOLabs.ai (Product & Business Intelligence Engineer, May 2024 – Sep 2024 | Sep 2026 – Present)
-  - PT. Lajukarsa Global Industri (Full Stack Web Developer Intern, May 2026 – Sep 2026)
+  - PT. Lajurkasa Global Industri (Full Stack Web Developer Intern, May 2026 – Sep 2026)
   - Apache Superset (Open Source Software Developer, Sep 2025 – Dec 2025)
 - **03 — Technical Competencies:** Categorized breakdown of AI & Automation, Languages, Frameworks, Databases & Security, Cloud & DevOps, and Engineering Practices.
 - **04 — Inquiries & Colophon:** Direct contact information (email, phone, location, LinkedIn, GitHub).

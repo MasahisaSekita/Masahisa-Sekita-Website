@@ -80,7 +80,7 @@ export const portfolioData = {
       ],
     },
     {
-      company: "PT. Lajukarsa Global Industri",
+      company: "PT. Lajurkasa Global Industri",
       role: "Full Stack Web Developer Intern",
       type: "Internship",
       period: "May 2026 – Sep 2026",
@@ -91,7 +91,7 @@ export const portfolioData = {
       achievements: [
         "Built AI-assisted business analytics that automatically summarized operational performance and generated executive insights from live company data.",
         "Architected Python ETL pipelines integrating ERP data through REST APIs and Apache Airflow to power executive dashboards, replacing manual collection of metrics from sales, production, inventory, and AR/AP and saving an estimated 2-3 hours per day of reporting effort.",
-        "Developed and deployed production full-stack web applications for PT. Lajukarsa Global Industri's corporate portal and its Thrill Bicycles brand using React, Next.js, and TypeScript, delivering responsive customer-facing platforms for enterprise capabilities, product catalogs, dealer information, and company news.",
+        "Developed and deployed production full-stack web applications for PT. Lajurkasa Global Industri's corporate portal and its Thrill Bicycles brand using React, Next.js, and TypeScript, delivering responsive customer-facing platforms for enterprise capabilities, product catalogs, dealer information, and company news.",
         "Integrated REST APIs across multiple business applications to consolidate fragmented systems into a single unified database, establishing a centralized source of truth for enterprise reporting."
       ],
       technologies: [
@@ -188,12 +188,12 @@ export const portfolioData = {
     {
       id: "thrill-bicycles-platform",
       index: "04",
-      title: "PT. Lajukarsa Global Industri & Thrill Bicycles Platforms",
+      title: "PT. Lajurkasa Global Industri & Thrill Bicycles Platforms",
       subtitle: "High-Availability Full-Stack Corporate & Brand Web Applications",
       category: "Full-Stack Web",
       period: "2026",
       description:
-        "Production customer-facing web applications built for PT. Lajukarsa Global Industri — spanning the corporate manufacturing portal and the Thrill Bicycles consumer platform delivering interactive product catalogs, authorized dealer locators, and real-time company announcements.",
+        "Production customer-facing web applications built for PT. Lajurkasa Global Industri — spanning the corporate manufacturing portal and the Thrill Bicycles consumer platform delivering interactive product catalogs, authorized dealer locators, and real-time company announcements.",
       impact: "Launched dual production web platforms & consolidated fragmented multi-ERP databases into a single source of truth",
       tags: ["Next.js", "React", "TypeScript", "Python ETL", "Apache Airflow", "REST APIs"],
       links: [
@@ -201,7 +201,7 @@ export const portfolioData = {
         { label: "Thrill Bicycles", url: "https://thrillwheels.com/" },
       ],
       highlights: [
-        "Architected and deployed both the PT. Lajukarsa Global Industri corporate website and the Thrill Bicycles product & dealer platform.",
+        "Architected and deployed both the PT. Lajurkasa Global Industri corporate website and the Thrill Bicycles product & dealer platform.",
         "Designed Airflow ETL pipelines consolidating multi-department metrics (sales, inventory, AR/AP).",
         "Saved 2-3 hours daily of executive manual reporting overhead."
       ],

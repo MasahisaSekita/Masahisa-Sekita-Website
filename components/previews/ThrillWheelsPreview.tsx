@@ -35,7 +35,7 @@ export default function ThrillWheelsPreview() {
       <div className="p-4 sm:p-5 bg-[#141211] space-y-3 font-sans">
         <div className="flex items-center justify-between border-b border-[#2B2724] pb-2 text-xs">
           <div className="flex items-center gap-3">
-            <span className="font-serif font-bold text-white tracking-wider">PT. LAJUKARSA GLOBAL INDUSTRI</span>
+            <span className="font-serif font-bold text-white tracking-wider">PT. LAJURKASA GLOBAL INDUSTRI</span>
             <span className="text-[#78716C] text-[11px] hidden sm:inline">| Corporate Portal &amp; Thrill Bicycles</span>
           </div>
           <div className="flex items-center gap-2 text-[10px] font-mono text-[#98C379]">
