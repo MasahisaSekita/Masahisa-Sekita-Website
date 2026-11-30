@@ -114,7 +114,7 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     await expect(expSection).toBeVisible();
 
     const expCards = expSection.locator("article");
-    await expect(expCards).toHaveCount(4);
+    await expect(expCards).toHaveCount(3);
 
     await expect(
       expSection.getByRole("heading", { name: "YOBOLabs.ai" })
@@ -148,9 +148,9 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     const expectedCategories = [
       "AI & Automation",
       "Languages",
-      "Frameworks & Frontend",
+      "Frameworks & Tools",
+      "Cloud & DevOps",
       "Databases & Security",
-      "Cloud, DevOps & Testing",
       "Engineering Practices",
     ];
 

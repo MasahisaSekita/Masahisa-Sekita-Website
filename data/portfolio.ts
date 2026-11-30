@@ -54,15 +54,16 @@ export const portfolioData = {
   experience: [
     {
       company: "YOBOLabs.ai",
-      role: "Product & Business Intelligence Junior Engineer",
+      role: "Product & Business Intelligence Engineer",
       type: "Full-Time",
-      period: "Sep 2026 – Present",
+      period: "May 2024 – Sep 2024 | Sep 2026 – Present",
       achievements: [
         "Engineered an automated fraud detection pipeline using BigQuery transaction telemetry and Claude API anomaly analysis, uncovering an active fraud scheme conducted by partner-firm personnel and halting ongoing financial and reputational exposure.",
         "Architected an end-to-end AI video intelligence pipeline using Apify and Gemini API with the Jev decision engine, automating pre-publishing QA to eliminate manual review bottlenecks and prevent Meta policy strikes and branding errors.",
         "Audited AR/AP financial workflows and remediated critical privilege escalation and authentication bypass vulnerabilities, enforcing RBAC, route protection, and rate limiting to secure sensitive financial records from unauthorized access.",
         "Built a high-availability social automation platform using TypeScript, Supabase, and Webhooks for Instagram and Threads, enabling automated keyword-triggered campaigns and saving the GTM team hours of manual daily outreach.",
-        "Architected an event-driven serverless JavaScript automation pipeline on Google Cloud infrastructure to synchronize live operational data with real-time dashboards, automating lead scoring to eliminate 15+ hours of manual data triage weekly and accelerate partner handoffs to real time."
+        "Architected an event-driven serverless JavaScript automation pipeline on Google Cloud infrastructure to synchronize live operational data with real-time dashboards, automating lead scoring to eliminate 15+ hours of manual data triage weekly and accelerate partner handoffs to real time.",
+        "Engineered an automated onboarding and lead-management pipeline for prospective partners, and executed a zero-downtime blue-green migration of over 18,000 business records into a secure BigQuery database."
       ],
       technologies: [
         "BigQuery",
@@ -74,6 +75,7 @@ export const portfolioData = {
         "Webhooks",
         "Google Cloud Platform",
         "RBAC",
+        "Blue-Green Migration",
         "ETL"
       ],
     },
@@ -81,7 +83,7 @@ export const portfolioData = {
       company: "PT. Lajukarsa Global Industri",
       role: "Full Stack Web Developer Intern",
       type: "Internship",
-      period: "Jun 2026 – Sep 2026",
+      period: "May 2026 – Sep 2026",
       links: [
         { label: "PT. LGI Site", url: "https://pt-lgi-website.vercel.app/" },
         { label: "Thrill Bicycles", url: "https://thrillwheels.com/" },
@@ -126,25 +128,6 @@ export const portfolioData = {
         "GitHub"
       ],
     },
-    {
-      company: "YOBO",
-      role: "Software Development Intern",
-      type: "Internship",
-      period: "May 2024 – Sep 2024",
-      achievements: [
-        "Designed and built a CRM platform that replaced manual Excel-based workflows, cutting sales documentation and admin overhead by ~90% and freeing the sales team to focus on customer acquisition.",
-        "Engineered an automated onboarding and lead-management pipeline for prospective partners, and executed a zero-downtime blue-green migration of over 18,000 business records into a secure BigQuery database.",
-        "Analyzed customer sales data to identify high-value market segments, producing performance reports and promotional campaigns that contributed to an increase in sales revenue of more than $2,000 per week."
-      ],
-      technologies: [
-        "CRM Systems",
-        "BigQuery",
-        "SQL",
-        "Blue-Green Migration",
-        "Data Analytics",
-        "ETL"
-      ],
-    },
   ] as Experience[],
 
   projects: [
@@ -152,18 +135,19 @@ export const portfolioData = {
       id: "course-matrix",
       index: "01",
       title: "AI Academic Planner (Course Matrix)",
-      subtitle: "Autonomous RAG Timetable Synthesis Agent",
-      category: "AI & Full-Stack",
+      subtitle: "Full-Stack & DevOps Engineer — Autonomous RAG Timetable Synthesis Agent",
+      category: "AI, Full-Stack & DevOps",
       period: "2025",
       description:
-        "Customer-facing AI scheduling assistant utilizing Retrieval-Augmented Generation (RAG) and vector embeddings to evaluate complex degree requirements and generate personalized course schedules.",
-      impact: "End-to-end live autonomous AI agent with constraint-solving backtracking engine",
-      tags: ["RAG", "Vector Database", "LangChain", "OpenAI API", "PostgreSQL", "Supabase", "React", "Node.js"],
+        "Customer-facing AI scheduling agent utilizing Retrieval-Augmented Generation (RAG), LangChain, and a Pinecone vector database to semantically query course prerequisites and generate conflict-free, personalized timetables.",
+      impact: "Sub-second API responsiveness (~250ms–900ms avg under 100+ concurrent users) with zero-intervention CI/CD deployment",
+      tags: ["RAG", "LangChain", "Pinecone", "TypeScript", "React", "Node.js (Express)", "PostgreSQL (Supabase)", "Docker", "GitHub Actions", "Google Cloud VM", "Jest", "JMeter"],
       githubUrl: "https://github.com/kevin-lann/course-matrix",
       highlights: [
-        "Synthesized student academic history with degree catalog embeddings via semantic search.",
-        "Built a backtracking constraint-satisfaction algorithm to generate conflict-free schedules in milliseconds.",
-        "Delivered a production conversational interface with interactive calendar controls and lockable time slots."
+        "AI & RAG Architecture: Spearheaded end-to-end development of a customer-facing AI scheduling agent using RAG, LangChain, and Pinecone vector embeddings to semantically query prerequisites and synthesize conflict-free timetables.",
+        "CI/CD & Cloud Infrastructure: Architected an automated CI/CD pipeline with GitHub Actions and Docker to run test suites, build commit-SHA and master container images, and deploy zero-intervention updates via SSH to a Google Cloud VM (e2-medium).",
+        "Testing & Performance Engineering: Directed unit, integration, and load testing protocols using Jest and Apache JMeter, validating sub-second API responsiveness (~250ms–900ms) under 100+ concurrent user loads.",
+        "Full-Stack & Agile Delivery: Collaborated in a 5-person Agile/Scrum team using TypeScript, React, Node.js (Express), and PostgreSQL (Supabase), enforcing strict GitHub PR code reviews and branch protection across bi-weekly sprints."
       ],
     },
     {
@@ -253,21 +237,18 @@ export const portfolioData = {
       skills: [
         "Retrieval-Augmented Generation (RAG)",
         "Vector Databases",
-        "ETL / ELT Pipelines",
+        "ETL/ELT Pipelines",
         "Gemini API",
         "Claude API",
-        "Apache Airflow",
-        "Multimodal LLMs",
-        "Agentic Workflows"
+        "Apache Airflow"
       ],
     },
     {
       category: "Languages",
       skills: [
+        "JavaScript",
         "TypeScript",
-        "JavaScript (ESNext)",
         "Python",
-        "SQL",
         "Java",
         "Kotlin",
         "C",
@@ -277,43 +258,47 @@ export const portfolioData = {
       ],
     },
     {
-      category: "Frameworks & Frontend",
+      category: "Frameworks & Tools",
       skills: [
         "React.js",
-        "Next.js (App Router)",
         "Node.js",
+        "Next.js",
         "TanStack",
-        "Tailwind CSS",
         "Flask",
-        "HTML5 / CSS3",
-        "Vite"
+        "HTML",
+        "CSS",
+        "Tailwind CSS",
+        "Vite",
+        "Jest",
+        "JUnit",
+        "JMeter"
+      ],
+    },
+    {
+      category: "Cloud & DevOps",
+      skills: [
+        "Docker",
+        "CI/CD",
+        "GitHub Actions",
+        "Google Cloud Platform",
+        "Git",
+        "Linux",
+        "Bash"
       ],
     },
     {
       category: "Databases & Security",
       skills: [
+        "SQL",
+        "NoSQL",
         "PostgreSQL",
-        "BigQuery",
-        "Supabase",
         "Redis",
         "MongoDB",
+        "Supabase",
         "Data Warehousing",
-        "RBAC",
         "API Security",
-        "Authentication / Authorization"
-      ],
-    },
-    {
-      category: "Cloud, DevOps & Testing",
-      skills: [
-        "Google Cloud Platform (GCP)",
-        "Docker",
-        "CI / CD Pipelines",
-        "GitHub Actions",
-        "Linux & Bash",
-        "Jest",
-        "JUnit",
-        "JMeter"
+        "RBAC",
+        "BigQuery"
       ],
     },
     {
@@ -324,8 +309,7 @@ export const portfolioData = {
         "SOAP",
         "Object-Oriented Design",
         "SOLID Principles",
-        "Agile / Scrum SDLC",
-        "Blue-Green Migrations"
+        "Agile SDLC"
       ],
     },
   ] as SkillGroup[],
