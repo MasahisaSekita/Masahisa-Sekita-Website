@@ -23,29 +23,29 @@ export default function FraudTelemetryPreview() {
           <div className="bg-[#1C1917] p-3 rounded border border-[#2B2724]">
             <div className="text-[#A8A29E] uppercase tracking-wider mb-1 flex items-center justify-between">
               <span>BigQuery + Claude API</span>
-              <span className="text-[#E06C75]">Anomaly Flagged</span>
+              <span className="text-[#E06C75]">4 Numbers Flagged</span>
             </div>
             <p className="text-stone-300 font-sans text-[11px] leading-relaxed mb-2">
-              Uncovered partner-firm billing irregularities across real-time transactional logs.
+              Flagged ~100 abused loyalty-discount transactions in 2 weeks across 3 partner outlets.
             </p>
             <div className="text-[10px] text-[#98C379] flex items-center gap-1">
               <span>🛡️</span>
-              <span>Financial exposure halted immediately</span>
+              <span>Exposed staff abuse &amp; halted abused program</span>
             </div>
           </div>
 
           {/* Stream 2: Video QA */}
           <div className="bg-[#1C1917] p-3 rounded border border-[#2B2724]">
             <div className="text-[#A8A29E] uppercase tracking-wider mb-1 flex items-center justify-between">
-              <span>Apify + Gemini Multimodal</span>
-              <span className="text-[#98C379]">QA Pass Rate: 99.4%</span>
+              <span>Apify + Gemini + Jev Model</span>
+              <span className="text-[#98C379]">Pre-Launch QA</span>
             </div>
             <p className="text-stone-300 font-sans text-[11px] leading-relaxed mb-2">
-              Automated pre-publishing review engine checking Meta policy and brand compliance.
+              Multimodal checks scoring logo fidelity, AI artifacts, and Meta policy compliance.
             </p>
             <div className="text-[10px] text-[#61AFEF] flex items-center gap-1">
               <span>⚡</span>
-              <span>100% elimination of manual review queue</span>
+              <span>Automated pre-publishing creative review</span>
             </div>
           </div>
         </div>

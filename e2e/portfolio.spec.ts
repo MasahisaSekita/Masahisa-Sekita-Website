@@ -33,7 +33,7 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     ).toBeVisible();
     await expect(
       page.getByText(
-        /I build AI-driven automation, high-availability growth systems/i
+        /I build AI-driven automation, serverless cloud backends, and resilient data pipelines/i
       )
     ).toBeVisible();
     await expect(page.locator("canvas")).toBeVisible();
@@ -51,24 +51,37 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     const projectCards = workSection.locator("article");
     await expect(projectCards).toHaveCount(5);
 
-    // Verify Project 01 - Course Matrix
+    // Verify Project 01 - Digger Rick
+    await expect(
+      workSection.getByRole("heading", {
+        name: "Digger Rick — Serverless Web Game",
+      })
+    ).toBeVisible();
+    await expect(
+      workSection.getByRole("link", { name: /Repository/i }).first()
+    ).toHaveAttribute("href", "https://github.com/MasahisaSekita/Digger-Rick");
+    await expect(
+      workSection.getByRole("link", { name: /Live Site/i }).first()
+    ).toHaveAttribute("href", "https://digger-rick.vercel.app");
+
+    // Verify Project 02 - Course Matrix
     await expect(
       workSection.getByRole("heading", {
         name: "AI Academic Planner (Course Matrix)",
       })
     ).toBeVisible();
 
-    // Verify Project 02 - Apache Superset
+    // Verify Project 03 - Apache Superset
     await expect(
       workSection.getByRole("heading", {
         name: "Apache Superset Dependency Modernization",
       })
     ).toBeVisible();
 
-    // Verify Project 04 - PT. Lajurkasa Global Industri & Thrill Bicycles Platforms + both live links
+    // Verify Project 05 - PT. Lajurkarsa Global Industri & Thrill Bicycles Platforms + both live links
     await expect(
       workSection.getByRole("heading", {
-        name: "PT. Lajurkasa Global Industri & Thrill Bicycles Platforms",
+        name: "PT. Lajurkarsa Global Industri & Thrill Bicycles Platforms",
       })
     ).toBeVisible();
 
@@ -121,7 +134,7 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     ).toBeVisible();
     await expect(
       expSection.getByRole("heading", {
-        name: "PT. Lajurkasa Global Industri",
+        name: "PT. Lajurkarsa Global Industri",
       })
     ).toBeVisible();
     await expect(
@@ -130,7 +143,7 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
       })
     ).toBeVisible();
 
-    // Check dual links on PT. Lajurkasa Global Industri experience card
+    // Check dual links on PT. Lajurkarsa Global Industri experience card
     await expect(
       expSection.getByRole("link", { name: /PT\. LGI Site/i })
     ).toHaveAttribute("href", "https://pt-lgi-website.vercel.app/");
@@ -139,19 +152,18 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     ).toHaveAttribute("href", "https://thrillwheels.com/");
   });
 
-  test("renders technical competencies across all 6 skill categories", async ({
+  test("renders technical competencies across all 5 skill categories", async ({
     page,
   }) => {
     const skillsSection = page.locator("section#skills");
     await expect(skillsSection).toBeVisible();
 
     const expectedCategories = [
-      "AI & Automation",
       "Languages",
-      "Frameworks & Tools",
+      "Frameworks & Testing",
       "Cloud & DevOps",
       "Databases & Security",
-      "Engineering Practices",
+      "AI & Data",
     ];
 
     for (const category of expectedCategories) {

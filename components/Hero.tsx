@@ -39,7 +39,7 @@ export default function Hero() {
 
           <div className="font-mono text-sm sm:text-[15px] text-[#44403C] leading-[1.8] space-y-5 max-w-lg">
             <p>
-              I build AI-driven automation, high-availability growth systems, and resilient data pipelines for ecommerce and B2B platforms.
+              I build AI-driven automation, serverless cloud backends, and resilient data pipelines across Python, TypeScript, and Java.
             </p>
 
             <p>

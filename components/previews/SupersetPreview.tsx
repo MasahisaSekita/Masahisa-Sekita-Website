@@ -20,14 +20,14 @@ export default function SupersetPreview() {
       {/* Code diff representation */}
       <div className="p-4 bg-[#141211] space-y-2 text-[11px]">
         <div className="text-[#78716C] text-[10px] uppercase tracking-wider mb-1">
-          Dependency Refactor: Marshmallow Legacy Upgrade
+          Marshmallow 4.x Compatibility: Schema Shim &amp; post_load Sanitization
         </div>
         <div className="bg-[#1C1917] p-2.5 rounded border border-[#2B2724] font-mono leading-relaxed space-y-1">
           <div className="text-[#E06C75] bg-[#E06C75]/10 px-2 py-0.5 rounded">
-            - from marshmallow import Schema, fields, post_load # deprecated v2 syntax
+            - pre-init undeclared FAB fields &amp; in-place json_data mutation (broken in v4)
           </div>
           <div className="text-[#98C379] bg-[#98C379]/10 px-2 py-0.5 rounded">
-            + from marshmallow import Schema, fields, EXCLUDE, post_load # modernized v3 schema
+            + idempotent _init_fields shim + contextvars post_load sanitization hook
           </div>
         </div>
 
@@ -35,15 +35,15 @@ export default function SupersetPreview() {
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-1 text-[10px]">
           <div className="bg-[#1F1B19] p-2 rounded border border-[#2B2724] flex items-center gap-1.5 text-[#98C379]">
             <span>✓</span>
-            <span>50+ Unit &amp; Integration Tests</span>
+            <span>50+ Files Audited</span>
           </div>
           <div className="bg-[#1F1B19] p-2 rounded border border-[#2B2724] flex items-center gap-1.5 text-[#98C379]">
             <span>✓</span>
-            <span>Jest &amp; Pytest Suites Passing</span>
+            <span>Pytest Unit Suite Passing</span>
           </div>
           <div className="bg-[#1F1B19] p-2 rounded border border-[#2B2724] flex items-center gap-1.5 text-[#E5C07B] col-span-2 sm:col-span-1">
             <span>●</span>
-            <span>Zero Regressions In Prod</span>
+            <span>Clean Upstream Merge</span>
           </div>
         </div>
       </div>

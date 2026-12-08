@@ -40,36 +40,37 @@ export const portfolioData = {
   personal: {
     name: "Masahisa Sekita",
     title: "Full-Stack Developer",
-    subtitle: "AI Automation, Data Pipelines & Internal Tooling",
+    subtitle: "AI Automation, Data Pipelines & Cloud Systems",
     availability: "Available for international & remote opportunities",
     email: "masahisasekita@gmail.com",
     linkedin: "https://www.linkedin.com/in/masahisa-sekita",
     github: "https://github.com/MasahisaSekita",
     summary:
-      "Computer Science graduate from the University of Toronto who builds AI-driven automation, high-availability growth systems, and secure full-stack applications for ecommerce and B2B platforms. Proven experience designing Python ETL pipelines, multimodal LLM analytics engines, and internal GTM platforms that convert raw operational data into automated business outcomes. Fluent in TypeScript, Python, Next.js, and SQL, with production expertise spanning BigQuery data architecture, Supabase API integrations, automated fraud detection, and secure systems design.",
+      "University of Toronto CS graduate building AI automation, serverless backends, and secure full-stack platforms using Python ETL (Airflow), multimodal LLM analytics, TypeScript/Next.js, Java/Spring Boot, BigQuery, Supabase, and AWS.",
     headline:
-      "Full-Stack Developer specializing in AI-driven automation, high-availability growth systems, and resilient data pipelines.",
+      "Full-Stack Developer specializing in AI automation, serverless cloud backends, and resilient data pipelines.",
   },
 
   experience: [
     {
       company: "YOBOLabs.ai",
-      role: "Product & Business Intelligence Engineer",
+      role: "Full Stack & Business Intelligence Engineer",
       type: "Full-Time",
-      period: "May 2024 – Sep 2024 | Sep 2026 – Present",
+      period: "May 2024 – Sep 2024 (Intern) | Sep 2026 – Present",
       achievements: [
-        "Engineered an automated fraud detection pipeline using BigQuery transaction telemetry and Claude API anomaly analysis, uncovering an active fraud scheme conducted by partner-firm personnel and halting ongoing financial and reputational exposure.",
-        "Architected an end-to-end AI video intelligence pipeline using Apify and Gemini API with the Jev decision engine, automating pre-publishing QA to eliminate manual review bottlenecks and prevent Meta policy strikes and branding errors.",
-        "Audited AR/AP financial workflows and remediated critical privilege escalation and authentication bypass vulnerabilities, enforcing RBAC, route protection, and rate limiting to secure sensitive financial records from unauthorized access.",
-        "Built a high-availability social automation platform using TypeScript, Supabase, and Webhooks for Instagram and Threads, enabling automated keyword-triggered campaigns and saving the GTM team hours of manual daily outreach.",
-        "Architected an event-driven serverless JavaScript automation pipeline on Google Cloud infrastructure to synchronize live operational data with real-time dashboards, automating lead scoring to eliminate 15+ hours of manual data triage weekly and accelerate partner handoffs to real time.",
-        "Engineered an automated onboarding and lead-management pipeline for prospective partners, and executed a zero-downtime blue-green migration of over 18,000 business records into a secure BigQuery database."
+        "Built a fraud detection pipeline (BigQuery + Claude API) that flagged 4 phone numbers tied to ~100 loyalty-discount transactions in 2 weeks across 3 partner outlets, exposing staff abusing the program and enabling the company to halt the abused program.",
+        "Architected an automated creative QA pipeline using Apify (brand asset scraping), Gemini API (multimodal checks), and TypeSafe AI’s Jev model to score ads on logo fidelity, AI artifacts, and Meta policy compliance pre-launch.",
+        "Audited AR/AP financial workflows and remediated privilege escalation and auth bypass vulnerabilities, enforcing RBAC, route protection, and rate limiting to secure sensitive financial records.",
+        "Built a high-availability social automation platform using TypeScript, Supabase, and Webhooks for Instagram and Threads, enabling keyword-triggered campaigns and saving the GTM team hours of manual daily outreach.",
+        "Architected an event-driven serverless JavaScript pipeline on GCP to sync live data with real-time dashboards and automate lead scoring, cutting 15+ hours of manual data triage weekly.",
+        "Built a partner onboarding/lead pipeline, executing a zero-downtime blue-green migration of 18,000+ records into BigQuery."
       ],
       technologies: [
         "BigQuery",
         "Claude API",
         "Gemini API",
         "Apify",
+        "TypeSafe AI",
         "TypeScript",
         "Supabase",
         "Webhooks",
@@ -80,29 +81,33 @@ export const portfolioData = {
       ],
     },
     {
-      company: "PT. Lajurkasa Global Industri",
-      role: "Full Stack Web Developer Intern",
-      type: "Internship",
+      company: "PT. Lajurkarsa Global Industri",
+      role: "Full-Stack & Data Engineer",
+      type: "Fixed Term",
       period: "May 2026 – Sep 2026",
       links: [
         { label: "PT. LGI Site", url: "https://pt-lgi-website.vercel.app/" },
         { label: "Thrill Bicycles", url: "https://thrillwheels.com/" },
       ],
       achievements: [
-        "Built AI-assisted business analytics that automatically summarized operational performance and generated executive insights from live company data.",
-        "Architected Python ETL pipelines integrating ERP data through REST APIs and Apache Airflow to power executive dashboards, replacing manual collection of metrics from sales, production, inventory, and AR/AP and saving an estimated 2-3 hours per day of reporting effort.",
-        "Developed and deployed production full-stack web applications for PT. Lajurkasa Global Industri's corporate portal and its Thrill Bicycles brand using React, Next.js, and TypeScript, delivering responsive customer-facing platforms for enterprise capabilities, product catalogs, dealer information, and company news.",
-        "Integrated REST APIs across multiple business applications to consolidate fragmented systems into a single unified database, establishing a centralized source of truth for enterprise reporting."
+        "Architected daily/monthly Python ETL pipelines (Apache Airflow DAGs, GitHub Actions cron) extracting Accurate ERP data via HMAC-SHA256 auth, backoff retries, and ThreadPoolExecutor concurrency, saving ~2–3 hrs daily.",
+        "Engineered pandas/openpyxl analytics for multi-currency (IDR/USD/CNY) AP/AR aging, GL cash, production delays, and 120-day FIFO slow-moving inventory via split 60-day ERP query windows, plus AI-assisted executive summaries.",
+        "Built Google Drive/Sheets API v4 OAuth2 sync updating Looker Studio tabs in-place without breaking gid links, backed by a GitHub Actions CI/CD suite (26 unittest cases, Airflow DagBag checks, E2E artifact validation).",
+        "Built and deployed the Thrill Bicycles web app and corporate web platform using React, Next.js, and TypeScript (product catalogs, authorized dealers, and company news)."
       ],
       technologies: [
+        "Python",
+        "Apache Airflow",
+        "pandas",
+        "openpyxl",
+        "OAuth2",
+        "HMAC-SHA256",
+        "GitHub Actions",
+        "Looker Studio",
         "React",
         "Next.js",
         "TypeScript",
-        "Python",
-        "Apache Airflow",
-        "REST APIs",
-        "ERP Integration",
-        "SQL"
+        "REST APIs"
       ],
     },
     {
@@ -112,19 +117,18 @@ export const portfolioData = {
       period: "Sep 2025 – Dec 2025",
       link: "https://github.com/apache/superset/pull/35920",
       achievements: [
-        "Co-developed a large-scale dependency migration by modernizing legacy Marshmallow implementations across 50+ files, leveraging framework documentation and extensive codebase analysis to ensure compatibility with newer versions.",
-        "Navigated and modified Apache Superset's full-stack architecture (Python, Flask, TypeScript, SQL) to update production-critical functionality while maintaining system stability.",
-        "Designed and implemented 50+ unit and integration tests using Jest and Python testing frameworks to validate migration correctness and prevent regressions.",
-        "Collaborated within a large open-source development environment using GitHub, following code review, version control, and software engineering best practices to deliver non-breaking contributions."
+        "Landed an upstream Marshmallow 4.x compatibility fix in Apache Superset (Python, Flask-AppBuilder), engineering an idempotent schema shim that pre-stubs undeclared FAB relationship fields before _init_fields while preserving real validation errors.",
+        "Updated theme POST/PUT schemas to run payload sanitization in Marshmallow 4-compatible post_load hooks using contextvars so sanitized json_data persists safely; audited 50+ files across the codebase for migration regressions.",
+        "Authored pytest unit tests covering schema initialization, patch idempotency, and unsafe theme-token sanitization, collaborating across maintainer PR reviews to ship a clean upstream merge."
       ],
       technologies: [
         "Python",
-        "Flask",
+        "Flask-AppBuilder",
+        "Marshmallow 4.x",
+        "pytest",
+        "contextvars",
         "TypeScript",
         "SQL",
-        "Jest",
-        "Marshmallow",
-        "CI/CD",
         "GitHub"
       ],
     },
@@ -132,8 +136,40 @@ export const portfolioData = {
 
   projects: [
     {
-      id: "course-matrix",
+      id: "digger-rick",
       index: "01",
+      title: "Digger Rick — Serverless Web Game",
+      subtitle: "Full-Stack & Cloud Engineer — 60 FPS Canvas Game on AWS Lambda & Terraform",
+      category: "Serverless Cloud & Full-Stack",
+      period: "2026",
+      description:
+        "Full-stack 60 FPS HTML5 Canvas excavation game backed by a Java 21 / Spring Boot 3.4 REST API on AWS Lambda (SnapStart), API Gateway HTTP API v2, single-table DynamoDB, and modular Terraform IaC with a $1 AWS Budgets guardrail.",
+      impact: "38 automated CI tests (Vitest, JUnit 5/MockMvc) + Terraform IaC validation with signed wall-clock anti-cheat & sub-budget serverless hosting",
+      tags: [
+        "Java 21",
+        "Spring Boot 3.4",
+        "AWS Lambda",
+        "SnapStart",
+        "API Gateway v2",
+        "DynamoDB",
+        "Terraform",
+        "React",
+        "TypeScript",
+        "HTML5 Canvas",
+        "Vitest",
+        "JUnit 5"
+      ],
+      githubUrl: "https://github.com/MasahisaSekita/Digger-Rick",
+      liveUrl: "https://digger-rick.vercel.app",
+      highlights: [
+        "Serverless Java API & Terraform IaC: Built a Java 21 / Spring Boot 3.4 REST API on AWS Lambda (SnapStart + EventBridge keep-warm) and API Gateway HTTP API v2 (edge throttling), backed by single-table DynamoDB (PK/SK + GSI1) and modular Terraform with a $1 AWS Budgets guardrail.",
+        "Auth, Anti-Cheat & Social Systems: Implemented salted PBKDF2-HMAC-SHA256 auth, HS256 JWTs, signed /runs/start wall-clock anti-cheat with stat bounds/rate limiting, Global/Daily/Friends leaderboards, and auto-saved guest progression.",
+        "Frontend Engine & CI/CD: Built a 60 FPS HTML5 Canvas + React + TypeScript game with Web Audio mix controls and mobile touch UI on Vercel, verified by GitHub Actions CI running 38 automated tests (Vitest, JUnit 5/MockMvc) and Terraform validation."
+      ],
+    },
+    {
+      id: "course-matrix",
+      index: "02",
       title: "AI Academic Planner (Course Matrix)",
       subtitle: "Full-Stack & DevOps Engineer — Autonomous RAG Timetable Synthesis Agent",
       category: "AI, Full-Stack & DevOps",
@@ -144,83 +180,66 @@ export const portfolioData = {
       tags: ["RAG", "LangChain", "Pinecone", "TypeScript", "React", "Node.js", "Express.js", "PostgreSQL (Supabase)", "Docker", "GitHub Actions", "Google Cloud VM", "Jest", "JMeter"],
       githubUrl: "https://github.com/kevin-lann/course-matrix",
       highlights: [
-        "AI & RAG Architecture: Spearheaded end-to-end development of a customer-facing AI scheduling agent using RAG, LangChain, and Pinecone vector embeddings to semantically query prerequisites and synthesize conflict-free timetables.",
-        "CI/CD & Cloud Infrastructure: Architected an automated CI/CD pipeline with GitHub Actions and Docker to run test suites, build commit-SHA and master container images, and deploy zero-intervention updates via SSH to a Google Cloud VM (e2-medium).",
-        "Testing & Performance Engineering: Directed unit, integration, and load testing protocols using Jest and Apache JMeter, validating sub-second API responsiveness (~250ms–900ms) under 100+ concurrent user loads.",
-        "Full-Stack & Agile Delivery: Collaborated in a 5-person Agile/Scrum team using TypeScript, React, Node.js (Express.js), and PostgreSQL (Supabase), enforcing strict GitHub PR code reviews and branch protection across bi-weekly sprints."
+        "AI & RAG Architecture: Co-developed a customer-facing AI scheduling agent using RAG, LangChain, and Pinecone vector search to semantically query course prerequisites and generate conflict-free timetables.",
+        "CI/CD & Cloud Infrastructure: Automated GitHub Actions + Docker CI/CD to run test suites, push commit-SHA container images, and deploy zero-intervention updates via SSH to a GCP e2-medium VM.",
+        "Testing & Performance Engineering: Directed Jest and Apache JMeter unit, integration, and load tests validating sub-second API latency (~250ms–900ms avg) under 100+ concurrent users.",
+        "Full-Stack & Agile Delivery: Built in a 5-person Agile/Scrum team (TypeScript, React, Express, Supabase PostgreSQL) with enforced GitHub PR reviews and branch protection."
       ],
     },
     {
       id: "apache-superset-migration",
-      index: "02",
+      index: "03",
       title: "Apache Superset Dependency Modernization",
-      subtitle: "Large-Scale Open-Source Architecture Refactor",
+      subtitle: "Upstream Marshmallow 4.x Compatibility & Schema Sanitization",
       category: "Open Source / Core Engineering",
       period: "2025",
       description:
-        "Modernized legacy Marshmallow serialization logic across 50+ production files in Apache Superset, ensuring upstream security, version compatibility, and stability across the platform.",
-      impact: "50+ core files refactored, 50+ unit/integration tests authored, merged upstream",
-      tags: ["Python", "Flask", "TypeScript", "Jest", "SQL", "Open Source", "PR #35920"],
+        "Landed an upstream Marshmallow 4.x compatibility fix in Apache Superset (Python, Flask-AppBuilder), engineering an idempotent schema shim and contextvars post_load sanitization across 50+ audited files.",
+      impact: "50+ codebase files audited for regressions, pytest suites authored, merged upstream in apache/superset",
+      tags: ["Python", "Flask-AppBuilder", "Marshmallow 4.x", "pytest", "contextvars", "Open Source", "PR #35920"],
       githubUrl: "https://github.com/apache/superset/pull/35920",
       highlights: [
-        "Analyzed complex schema inheritance patterns across Superset's enterprise data exploration codebase.",
-        "Implemented comprehensive regression test suites in Jest and pytest.",
-        "Navigated multi-stakeholder open-source review workflows to ensure zero breakage."
+        "Engineered an idempotent schema shim pre-stubbing undeclared FAB relationship fields before _init_fields while preserving real validation errors.",
+        "Updated theme POST/PUT schemas to run payload sanitization in Marshmallow 4-compatible post_load hooks using contextvars so sanitized json_data persists safely.",
+        "Authored pytest unit tests covering schema initialization, patch idempotency, and unsafe theme-token sanitization across maintainer PR reviews."
       ],
     },
     {
       id: "fraud-video-intelligence",
-      index: "03",
+      index: "04",
       title: "Automated Fraud Detection & Video QA Engine",
       subtitle: "Operational Telemetry & Multimodal LLM Intelligence",
       category: "AI Automation & Security",
       period: "2026",
       description:
-        "Dual telemetry pipeline at YOBOLabs: combines BigQuery transaction auditing with Claude API anomaly classification to catch fraudulent activities, alongside a Gemini-powered automated video QA engine.",
-      impact: "Halted ongoing financial exposure; automated 100% of pre-publishing marketing review",
-      tags: ["BigQuery", "Claude API", "Gemini API", "Apify", "Jev Engine", "RBAC", "TypeScript"],
+        "Dual telemetry pipeline at YOBOLabs: pairs BigQuery transaction auditing with Claude API anomaly classification to expose partner-outlet loyalty fraud, alongside a multimodal Gemini + TypeSafe AI Jev pre-launch creative QA engine.",
+      impact: "Flagged 4 phone numbers tied to ~100 abused loyalty transactions in 2 weeks across 3 partner outlets; halted program abuse & automated pre-launch creative QA",
+      tags: ["BigQuery", "Claude API", "Gemini API", "Apify", "TypeSafe AI (Jev)", "RBAC", "TypeScript"],
       highlights: [
-        "Uncovered fraudulent partner billing schemes in real-time by inspecting transaction anomalies with Claude API.",
-        "Automated pre-publishing video validation against strict Meta compliance policies using multimodal Gemini APIs.",
-        "Patched privilege escalation attack vectors across AR/AP financial routing."
+        "Flagged 4 phone numbers tied to ~100 loyalty-discount transactions in 2 weeks across 3 partner outlets, exposing staff program abuse and halting ongoing financial loss.",
+        "Automated pre-launch creative QA using Apify brand asset scraping, Gemini API multimodal checks, and TypeSafe AI’s Jev model to score logo fidelity, AI artifacts, and Meta policy compliance.",
+        "Audited AR/AP financial workflows and remediated privilege escalation and auth bypass vectors with strict RBAC, route protection, and rate limiting."
       ],
     },
     {
       id: "thrill-bicycles-platform",
-      index: "04",
-      title: "PT. Lajurkasa Global Industri & Thrill Bicycles Platforms",
-      subtitle: "High-Availability Full-Stack Corporate & Brand Web Applications",
-      category: "Full-Stack Web",
+      index: "05",
+      title: "PT. Lajurkarsa Global Industri & Thrill Bicycles Platforms",
+      subtitle: "Full-Stack Web Apps & Airflow ERP Data Pipelines",
+      category: "Full-Stack Web & Data Engineering",
       period: "2026",
       description:
-        "Production customer-facing web applications built for PT. Lajurkasa Global Industri — spanning the corporate manufacturing portal and the Thrill Bicycles consumer platform delivering interactive product catalogs, authorized dealer locators, and real-time company announcements.",
-      impact: "Launched dual production web platforms & consolidated fragmented multi-ERP databases into a single source of truth",
-      tags: ["Next.js", "React", "TypeScript", "Python ETL", "Apache Airflow", "REST APIs"],
+        "Production React/Next.js/TypeScript web applications for PT. Lajurkarsa Global Industri and Thrill Bicycles, paired with automated Python/Airflow ETL pipelines and Google Sheets API v4 OAuth2 reporting sync.",
+      impact: "Saved ~2–3 hrs daily via automated HMAC-SHA256 ERP pipelines & 26-test CI/CD suite while launching dual production web platforms",
+      tags: ["Next.js", "React", "TypeScript", "Python", "Apache Airflow", "pandas", "OAuth2", "HMAC-SHA256"],
       links: [
         { label: "PT. LGI Site", url: "https://pt-lgi-website.vercel.app/" },
         { label: "Thrill Bicycles", url: "https://thrillwheels.com/" },
       ],
       highlights: [
-        "Architected and deployed both the PT. Lajurkasa Global Industri corporate website and the Thrill Bicycles product & dealer platform.",
-        "Designed Airflow ETL pipelines consolidating multi-department metrics (sales, inventory, AR/AP).",
-        "Saved 2-3 hours daily of executive manual reporting overhead."
-      ],
-    },
-    {
-      id: "cloud-testing-infra",
-      index: "05",
-      title: "Cloud Infrastructure & Load Testing Suite",
-      subtitle: "Distributed Systems & Automated Testing Protocol",
-      category: "Cloud & DevOps",
-      period: "2024",
-      description:
-        "Automated integration and load-testing infrastructure using JUnit and Apache JMeter, paired with continuous Docker deployments on Google Cloud VMs.",
-      impact: "Zero-downtime blue-green migration & rigorous performance profiling under peak concurrency",
-      tags: ["Google Cloud Platform", "Docker", "JUnit", "JMeter", "CI/CD", "Java", "Firebase"],
-      highlights: [
-        "Simulated heavy concurrent user load profiles to identify bottleneck API endpoints.",
-        "Implemented containerized CD deployment pipeline for store owner interfaces.",
-        "Ensured strict reliability thresholds across Firebase and Java backends."
+        "Built and deployed the Thrill Bicycles web app and PT. Lajurkarsa Global Industri corporate portal using React, Next.js, and TypeScript (catalogs, dealers, news).",
+        "Architected daily/monthly Python ETL pipelines (Airflow DAGs, GitHub Actions cron) extracting Accurate ERP data via HMAC-SHA256 auth, backoff retries, and ThreadPoolExecutor concurrency.",
+        "Built multi-currency (IDR/USD/CNY) pandas/openpyxl analytics and Google Sheets API v4 OAuth2 Looker Studio sync backed by 26 unittest cases, Airflow DagBag checks, and E2E artifact validation."
       ],
     },
   ] as Project[],
@@ -233,24 +252,12 @@ export const portfolioData = {
 
   skills: [
     {
-      category: "AI & Automation",
-      skills: [
-        "Retrieval-Augmented Generation (RAG)",
-        "Vector Databases",
-        "ETL/ELT Pipelines",
-        "Gemini API",
-        "Claude API",
-        "Apache Airflow"
-      ],
-    },
-    {
       category: "Languages",
       skills: [
         "JavaScript",
         "TypeScript",
         "Python",
         "Java",
-        "Kotlin",
         "C",
         "C++",
         "C#",
@@ -258,18 +265,16 @@ export const portfolioData = {
       ],
     },
     {
-      category: "Frameworks & Tools",
+      category: "Frameworks & Testing",
       skills: [
         "React.js",
+        "Next.js",
         "Node.js",
         "Express.js",
-        "Next.js",
-        "TanStack",
-        "Flask",
-        "HTML",
-        "CSS",
-        "Tailwind CSS",
+        "Spring Boot",
         "Vite",
+        "Tailwind CSS",
+        "Vitest",
         "Jest",
         "JUnit",
         "JMeter"
@@ -278,13 +283,13 @@ export const portfolioData = {
     {
       category: "Cloud & DevOps",
       skills: [
+        "AWS (Lambda, API GW, DynamoDB, EventBridge, S3, CloudFront)",
+        "GCP",
+        "Terraform",
         "Docker",
-        "CI/CD",
         "GitHub Actions",
-        "Google Cloud Platform",
         "Git",
-        "Linux",
-        "Bash"
+        "Linux"
       ],
     },
     {
@@ -292,24 +297,26 @@ export const portfolioData = {
       skills: [
         "SQL",
         "NoSQL",
+        "DynamoDB",
+        "BigQuery",
         "PostgreSQL",
-        "Redis",
         "MongoDB",
         "Supabase",
-        "Data Warehousing",
-        "API Security",
-        "RBAC",
-        "BigQuery"
+        "PBKDF2/JWT",
+        "OAuth2",
+        "HMAC",
+        "RBAC"
       ],
     },
     {
-      category: "Engineering Practices",
+      category: "AI & Data",
       skills: [
-        "RESTful APIs",
-        "GraphQL",
-        "SOAP",
-        "Object-Oriented Design",
-        "SOLID Principles",
+        "RAG",
+        "Vector DBs",
+        "ETL/ELT",
+        "pandas",
+        "Apache Airflow",
+        "REST APIs",
         "Agile SDLC"
       ],
     },

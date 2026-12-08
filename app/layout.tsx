@@ -6,19 +6,24 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Masahisa Sekita — Full-Stack Developer",
   description:
-    "Computer Science graduate from the University of Toronto building AI-driven automation, high-availability growth systems, and secure full-stack applications for ecommerce and B2B platforms.",
+    "University of Toronto CS graduate building AI automation, serverless cloud backends, and secure full-stack platforms using Python ETL (Airflow), multimodal LLM analytics, TypeScript/Next.js, Java/Spring Boot, BigQuery, Supabase, and AWS.",
   keywords: [
     "Masahisa Sekita",
     "Full-Stack Developer",
     "AI Automation",
     "Data Pipelines",
-    "Internal Tooling",
+    "Cloud Systems",
     "University of Toronto",
     "TypeScript",
     "Python",
+    "Java",
+    "Spring Boot",
+    "AWS Lambda",
+    "Terraform",
     "Next.js",
     "BigQuery",
     "Supabase",
+    "Apache Airflow",
     "Apache Superset"
   ],
   authors: [{ name: "Masahisa Sekita", url: "https://www.linkedin.com/in/masahisa-sekita" }],
@@ -26,17 +31,17 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://masahisa-sekita.vercel.app",
+    url: "https://masahisasekita.com",
     title: "Masahisa Sekita — Full-Stack Developer",
     description:
-      "Computer Science graduate from the University of Toronto building AI automation, high-availability growth systems, and data pipelines.",
+      "University of Toronto CS graduate building AI automation, serverless backends, and secure full-stack platforms across Python, TypeScript, Java/Spring Boot, AWS, and GCP.",
     siteName: "Masahisa Sekita",
   },
   twitter: {
     card: "summary_large_image",
     title: "Masahisa Sekita — Full-Stack Developer",
     description:
-      "Computer Science graduate from the University of Toronto building AI automation, high-availability growth systems, and data pipelines.",
+      "University of Toronto CS graduate building AI automation, serverless backends, and secure full-stack platforms across Python, TypeScript, Java/Spring Boot, AWS, and GCP.",
   },
 };
 

@@ -66,8 +66,8 @@ export default function ThrillWheelsPreview() {
 
         {/* Backend pipeline status note */}
         <div className="bg-[#1B1816] p-2.5 rounded border border-[#292421] text-[11px] text-[#A8A29E] font-mono flex items-center justify-between">
-          <span>Consolidated REST APIs: Multi-ERP database synchronization</span>
-          <span className="text-[#E5C07B] hidden sm:inline">-2 to 3 hrs/day manual reporting</span>
+          <span>HMAC-SHA256 ERP ETL + Sheets API v4 OAuth2 Sync (26 CI tests)</span>
+          <span className="text-[#E5C07B] hidden sm:inline">~2–3 hrs/day saved</span>
         </div>
       </div>
     </div>

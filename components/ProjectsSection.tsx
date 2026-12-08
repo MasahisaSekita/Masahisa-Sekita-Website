@@ -4,6 +4,7 @@ import { useState } from "react";
 import { portfolioData, Project } from "@/data/portfolio";
 import { ArrowUpRight, ChevronDown, ChevronUp } from "lucide-react";
 import CourseMatrixPreview from "@/components/previews/CourseMatrixPreview";
+import DiggerRickPreview from "@/components/previews/DiggerRickPreview";
 import ThrillWheelsPreview from "@/components/previews/ThrillWheelsPreview";
 import SupersetPreview from "@/components/previews/SupersetPreview";
 import FraudTelemetryPreview from "@/components/previews/FraudTelemetryPreview";
@@ -18,6 +19,8 @@ export default function ProjectsSection() {
 
   const renderVisualPreview = (id: string) => {
     switch (id) {
+      case "digger-rick":
+        return <DiggerRickPreview />;
       case "course-matrix":
         return <CourseMatrixPreview />;
       case "thrill-bicycles-platform":
