@@ -36,6 +36,12 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
         /I build AI-driven automation, serverless cloud backends, and resilient data pipelines/i
       )
     ).toBeVisible();
+    await expect(
+      page.getByRole("link", { name: /View Resume/i })
+    ).toHaveAttribute("href", "/resume");
+    await expect(
+      page.getByRole("link", { name: /Download PDF/i })
+    ).toHaveAttribute("href", "/Masahisa-Sekita-Resume.pdf");
     await expect(page.locator("canvas")).toBeVisible();
   });
 
@@ -216,5 +222,35 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     await expect(
       footer.getByRole("button", { name: /Back to Top/i })
     ).toBeVisible();
+  });
+
+  test("renders /resume page with action buttons and serves downloadable PDF", async ({
+    page,
+    request,
+  }) => {
+    await page.getByRole("link", { name: /View Resume/i }).click();
+    await expect(page).toHaveURL(/\/resume$/);
+    await expect(page).toHaveTitle(/Resume — Masahisa Sekita/);
+
+    await expect(
+      page.getByRole("heading", { name: "Masahisa Sekita" })
+    ).toBeVisible();
+    await expect(
+      page.getByRole("link", { name: /Download PDF/i })
+    ).toHaveAttribute("href", "/Masahisa-Sekita-Resume.pdf");
+    await expect(
+      page.getByRole("link", { name: /Open PDF/i })
+    ).toHaveAttribute("href", "/Masahisa-Sekita-Resume.pdf");
+    await expect(
+      page.getByRole("button", { name: /Print/i })
+    ).toBeVisible();
+
+    await expect(
+      page.getByText("Digger Rick — Serverless Web Game")
+    ).toBeVisible();
+
+    const pdfResponse = await request.get("/Masahisa-Sekita-Resume.pdf");
+    expect(pdfResponse.status()).toBe(200);
+    expect(pdfResponse.headers()["content-type"]).toContain("application/pdf");
   });
 });

@@ -73,3 +73,26 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #e52e1e;
 }
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.28in 0.4in;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #1c1917 !important;
+  }
+
+  header.site-navbar,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    padding-top: 0 !important;
+  }
+}

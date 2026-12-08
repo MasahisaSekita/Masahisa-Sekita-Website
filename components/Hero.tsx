@@ -1,6 +1,8 @@
 "use client";
 
 import { useRef } from "react";
+import Link from "next/link";
+import { Download, FileText } from "lucide-react";
 import InteractiveHeroField from "./InteractiveHeroField";
 
 export default function Hero() {
@@ -45,6 +47,24 @@ export default function Hero() {
             <p>
               I value <strong className="font-bold text-[#1C1917]">clarity</strong>, <strong className="font-bold text-[#1C1917]">resilience</strong>, and <strong className="font-bold text-[#1C1917]">integrity</strong> above all else. These ideals guide my approach to engineering and problem solving in general.
             </p>
+          </div>
+
+          <div className="mt-7 flex flex-wrap items-center gap-3 font-mono text-xs">
+            <Link
+              href="/resume"
+              className="px-4 py-2.5 rounded-lg bg-[#1C1917] hover:bg-[#E52E1E] text-[#FAF8F5] transition inline-flex items-center gap-2 shadow-sm"
+            >
+              <FileText className="w-3.5 h-3.5" />
+              <span>View Resume</span>
+            </Link>
+            <a
+              href="/Masahisa-Sekita-Resume.pdf"
+              download="Masahisa-Sekita-Resume.pdf"
+              className="px-4 py-2.5 rounded-lg bg-[#F8F5EE] hover:bg-[#EFE9DC] text-[#1C1917] border border-[#DDD7C9] transition inline-flex items-center gap-2"
+            >
+              <Download className="w-3.5 h-3.5 opacity-75" />
+              <span>Download PDF</span>
+            </a>
           </div>
         </div>
 

@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { portfolioData } from "@/data/portfolio";
-import { ArrowUpRight, Copy, Check } from "lucide-react";
+import { ArrowUpRight, Copy, Check, Download } from "lucide-react";
 import { useState } from "react";
 
 export default function ContactSection() {
@@ -79,7 +80,7 @@ export default function ContactSection() {
             <span className="uppercase tracking-wider text-[#A8A29E] block mb-1">
               Profiles &amp; Code
             </span>
-            <div className="flex items-center gap-5">
+            <div className="flex flex-wrap items-center gap-5">
               <a
                 href={personal.linkedin}
                 target="_blank"
@@ -97,6 +98,21 @@ export default function ContactSection() {
               >
                 <span>GitHub</span>
                 <ArrowUpRight className="w-3 h-3 opacity-60" />
+              </a>
+              <Link
+                href="/resume"
+                className="text-[#1C1917] hover:opacity-60 transition inline-flex items-center gap-0.5 editorial-link font-medium"
+              >
+                <span>Resume</span>
+                <ArrowUpRight className="w-3 h-3 opacity-60" />
+              </Link>
+              <a
+                href="/Masahisa-Sekita-Resume.pdf"
+                download="Masahisa-Sekita-Resume.pdf"
+                className="text-[#1C1917] hover:opacity-60 transition inline-flex items-center gap-1 editorial-link font-medium"
+              >
+                <span>PDF</span>
+                <Download className="w-3 h-3 opacity-60" />
               </a>
             </div>
           </div>

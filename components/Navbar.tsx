@@ -1,10 +1,13 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
+  const pathname = usePathname();
+  const prefix = pathname === "/" ? "" : "/";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -16,7 +19,7 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#0C0A09]/95 backdrop-blur-md border-b border-[#292524] ${
+      className={`site-navbar fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#0C0A09]/95 backdrop-blur-md border-b border-[#292524] ${
         scrolled
           ? "py-3.5 shadow-[0_4px_20px_rgba(0,0,0,0.35)]"
           : "py-5 sm:py-6"
@@ -67,27 +70,35 @@ export default function Navbar() {
         </Link>
 
         {/* Navigation Links */}
-        <nav className="flex items-center gap-6 sm:gap-8 font-sans text-sm font-medium text-stone-200">
+        <nav className="flex items-center gap-5 sm:gap-7 font-sans text-sm font-medium text-stone-200">
           <Link
-            href="#work"
+            href={`${prefix}#work`}
             className="hover:text-white transition editorial-link"
           >
             Work
           </Link>
           <Link
-            href="#experience"
+            href={`${prefix}#experience`}
             className="hover:text-white transition editorial-link"
           >
             Experience
           </Link>
           <Link
-            href="#principles"
+            href={`${prefix}#principles`}
             className="hover:text-white transition editorial-link hidden sm:inline"
           >
             About
           </Link>
           <Link
-            href="#contact"
+            href="/resume"
+            className={`hover:text-white transition editorial-link ${
+              pathname === "/resume" ? "text-white" : ""
+            }`}
+          >
+            Resume
+          </Link>
+          <Link
+            href={`${prefix}#contact`}
             className="hover:text-white transition editorial-link text-white font-semibold"
           >
             Contact
