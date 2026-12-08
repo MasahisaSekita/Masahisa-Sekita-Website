@@ -253,4 +253,23 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     expect(pdfResponse.status()).toBe(200);
     expect(pdfResponse.headers()["content-type"]).toContain("application/pdf");
   });
+
+  test("serves SVG, ICO, and Apple Touch favicons cleanly", async ({
+    page,
+    request,
+  }) => {
+    const iconLinks = page.locator('head link[rel="icon"]');
+    expect(await iconLinks.count()).toBeGreaterThan(0);
+
+    const faviconIco = await request.get("/favicon.ico");
+    expect(faviconIco.status()).toBe(200);
+
+    const iconSvg = await request.get("/icon.svg");
+    expect(iconSvg.status()).toBe(200);
+    expect(iconSvg.headers()["content-type"]).toContain("image/svg+xml");
+
+    const appleIcon = await request.get("/apple-icon.png");
+    expect(appleIcon.status()).toBe(200);
+    expect(appleIcon.headers()["content-type"]).toContain("image/png");
+  });
 });
