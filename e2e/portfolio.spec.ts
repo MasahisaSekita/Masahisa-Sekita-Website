@@ -38,9 +38,9 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     ).toBeVisible();
     await expect(
       page.getByRole("link", { name: /View Resume/i })
-    ).toHaveAttribute("href", "/resume");
+    ).toHaveAttribute("href", "/Masahisa-Sekita-Resume.pdf");
     await expect(
-      page.getByRole("link", { name: /Download PDF/i })
+      page.getByRole("link", { name: /Download Resume/i })
     ).toHaveAttribute("href", "/Masahisa-Sekita-Resume.pdf");
     await expect(page.locator("canvas")).toBeVisible();
   });
@@ -211,7 +211,7 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     // Verify LinkedIn & GitHub links
     await expect(
       contactSection.getByRole("link", { name: /LinkedIn/i })
-    ).toHaveAttribute("href", "https://www.linkedin.com/in/masahisa-sekita");
+    ).toHaveAttribute("href", "https://www.linkedin.com/in/masahisa-sekita-57a7a8148/");
     await expect(
       contactSection.getByRole("link", { name: /GitHub/i })
     ).toHaveAttribute("href", "https://github.com/MasahisaSekita");
@@ -228,7 +228,7 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
     page,
     request,
   }) => {
-    await page.getByRole("link", { name: /View Resume/i }).click();
+    await page.locator("header").getByRole("link", { name: /^Resume$/i }).click();
     await expect(page).toHaveURL(/\/resume$/);
     await expect(page).toHaveTitle(/Resume — Masahisa Sekita/);
 

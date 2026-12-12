@@ -43,7 +43,7 @@ export const portfolioData = {
     subtitle: "AI Automation, Data Pipelines & Cloud Systems",
     availability: "Available for international & remote opportunities",
     email: "masahisasekita@gmail.com",
-    linkedin: "https://www.linkedin.com/in/masahisa-sekita",
+    linkedin: "https://www.linkedin.com/in/masahisa-sekita-57a7a8148/",
     github: "https://github.com/MasahisaSekita",
     summary:
       "University of Toronto CS graduate building AI automation, serverless backends, and secure full-stack platforms using Python ETL (Airflow), multimodal LLM analytics, TypeScript/Next.js, Java/Spring Boot, BigQuery, Supabase, and AWS.",

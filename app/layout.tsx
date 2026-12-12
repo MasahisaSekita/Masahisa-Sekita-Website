@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "Apache Airflow",
     "Apache Superset"
   ],
-  authors: [{ name: "Masahisa Sekita", url: "https://www.linkedin.com/in/masahisa-sekita" }],
+  authors: [{ name: "Masahisa Sekita", url: "https://www.linkedin.com/in/masahisa-sekita-57a7a8148/" }],
   creator: "Masahisa Sekita",
   openGraph: {
     type: "website",
