@@ -46,7 +46,7 @@ export const portfolioData = {
     linkedin: "https://www.linkedin.com/in/masahisa-sekita-57a7a8148/",
     github: "https://github.com/MasahisaSekita",
     summary:
-      "University of Toronto CS graduate building AI automation, serverless backends, and secure full-stack platforms using Python ETL (Airflow), multimodal LLM analytics, TypeScript/Next.js, Java/Spring Boot, BigQuery, Supabase, and AWS.",
+      "University of Toronto Computer Science graduate building AI-driven automation, serverless cloud backends, and secure full-stack platforms across Python ETL (Apache Airflow), multimodal LLM analytics, TypeScript/Next.js, and Java/Spring Boot. Proven track record shipping production BigQuery fraud detection, multi-currency ERP financial telemetry pipelines, Terraform-managed AWS serverless APIs, and upstream open-source fixes backed by automated testing and RBAC security controls.",
     headline:
       "Full-Stack Developer specializing in AI automation, serverless cloud backends, and resilient data pipelines.",
   },
@@ -144,7 +144,7 @@ export const portfolioData = {
       period: "2026",
       description:
         "Full-stack 60 FPS HTML5 Canvas excavation game backed by a Java 21 / Spring Boot 3.4 REST API on AWS Lambda (SnapStart), API Gateway HTTP API v2, single-table DynamoDB, and modular Terraform IaC with a $1 AWS Budgets guardrail.",
-      impact: "38 automated CI tests (Vitest, JUnit 5/MockMvc) + Terraform IaC validation with signed wall-clock anti-cheat & sub-budget serverless hosting",
+      impact: "70 automated CI tests (Vitest, JUnit 5/MockMvc concurrency suites) + Terraform IaC validation with signed wall-clock anti-cheat, concurrency locks & sub-budget serverless hosting",
       tags: [
         "Java 21",
         "Spring Boot 3.4",
@@ -163,8 +163,8 @@ export const portfolioData = {
       liveUrl: "https://digger-rick.vercel.app",
       highlights: [
         "Serverless Java API & Terraform IaC: Built a Java 21 / Spring Boot 3.4 REST API on AWS Lambda (SnapStart + EventBridge keep-warm) and API Gateway HTTP API v2 (edge throttling), backed by single-table DynamoDB (PK/SK + GSI1) and modular Terraform with a $1 AWS Budgets guardrail.",
-        "Auth, Anti-Cheat & Social Systems: Implemented salted PBKDF2-HMAC-SHA256 auth, HS256 JWTs, signed /runs/start wall-clock anti-cheat with stat bounds/rate limiting, Global/Daily/Friends leaderboards, and auto-saved guest progression.",
-        "Frontend Engine & CI/CD: Built a 60 FPS HTML5 Canvas + React + TypeScript game with Web Audio mix controls and mobile touch UI on Vercel, verified by GitHub Actions CI running 38 automated tests (Vitest, JUnit 5/MockMvc) and Terraform validation."
+        "Auth, Anti-Cheat & Social Systems: Implemented salted PBKDF2-HMAC-SHA256 auth, HS256 JWTs, signed /runs/start wall-clock anti-cheat with stat bounds, rate limiting, and concurrency locks, Global/Daily/Friends leaderboards, and idempotent guest progression.",
+        "Frontend Engine & CI/CD: Built a 60 FPS HTML5 Canvas + React + TypeScript game with Web Audio controls, double-submit guards, and mobile touch UI on Vercel, verified by GitHub Actions CI running 70 automated tests (Vitest, JUnit 5/MockMvc concurrency suites) and Terraform validation."
       ],
     },
     {

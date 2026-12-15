@@ -52,7 +52,7 @@ export default function DiggerRickPreview() {
 
           <div className="pt-2 border-t border-[#2F2B28] flex items-center justify-between text-[10px] text-[#A8A29E]">
             <span>React + TypeScript + Web Audio</span>
-            <span className="text-[#98C379]">Guest Auto-Save</span>
+            <span className="text-[#98C379]">Idempotent Guest Save</span>
           </div>
         </div>
 
@@ -80,7 +80,7 @@ export default function DiggerRickPreview() {
 
           <div className="pt-2 border-t border-[#2F2B28] flex items-center justify-between text-[10px] text-[#A8A29E]">
             <span>Terraform IaC ($1 AWS Budget)</span>
-            <span className="text-[#98C379]">38 CI Tests Passing</span>
+            <span className="text-[#98C379]">70 CI Tests Passing</span>
           </div>
         </div>
       </div>
