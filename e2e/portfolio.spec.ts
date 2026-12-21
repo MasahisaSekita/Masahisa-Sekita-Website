@@ -208,13 +208,19 @@ test.describe("Masahisa Sekita Portfolio — End-to-End Suite", () => {
       contactSection.getByText(/Copied to clipboard/i)
     ).toBeVisible();
 
-    // Verify LinkedIn & GitHub links
+    // Verify LinkedIn, GitHub & Resume links
     await expect(
       contactSection.getByRole("link", { name: /LinkedIn/i })
     ).toHaveAttribute("href", "https://www.linkedin.com/in/masahisa-sekita-57a7a8148/");
     await expect(
       contactSection.getByRole("link", { name: /GitHub/i })
     ).toHaveAttribute("href", "https://github.com/MasahisaSekita");
+    await expect(
+      contactSection.getByRole("link", { name: /^Resume$/i })
+    ).toHaveAttribute("href", "/Masahisa-Sekita-Resume.pdf");
+    await expect(
+      contactSection.getByRole("link", { name: /Download Resume/i })
+    ).toHaveAttribute("href", "/Masahisa-Sekita-Resume.pdf");
 
     // Footer & Back to Top button
     const footer = page.locator("footer");

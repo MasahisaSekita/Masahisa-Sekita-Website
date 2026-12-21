@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { portfolioData } from "@/data/portfolio";
 import { ArrowUpRight, Copy, Check, Download } from "lucide-react";
 import { useState } from "react";
@@ -99,19 +98,21 @@ export default function ContactSection() {
                 <span>GitHub</span>
                 <ArrowUpRight className="w-3 h-3 opacity-60" />
               </a>
-              <Link
-                href="/resume"
+              <a
+                href="/Masahisa-Sekita-Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-[#1C1917] hover:opacity-60 transition inline-flex items-center gap-0.5 editorial-link font-medium"
               >
                 <span>Resume</span>
                 <ArrowUpRight className="w-3 h-3 opacity-60" />
-              </Link>
+              </a>
               <a
                 href="/Masahisa-Sekita-Resume.pdf"
                 download="Masahisa-Sekita-Resume.pdf"
                 className="text-[#1C1917] hover:opacity-60 transition inline-flex items-center gap-1 editorial-link font-medium"
               >
-                <span>PDF</span>
+                <span>Download Resume</span>
                 <Download className="w-3 h-3 opacity-60" />
               </a>
             </div>
