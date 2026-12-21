@@ -54,7 +54,7 @@ export default function ResumePage() {
             </a>
             <span aria-hidden="true">•</span>
             <a
-              href="https://masahisasekita.com"
+              href="https://masahisa-sekita-website.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[#1C1917] underline decoration-[#D5CEC0] underline-offset-2"
